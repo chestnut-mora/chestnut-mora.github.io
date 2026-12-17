@@ -91,12 +91,12 @@
       "sourceImageUrl": "https://myship.7-11.com.tw/i/cgdm/GM2602274753732/2610101385341420.jpg",
       "sourceUrl": "https://myship.7-11.com.tw/general/detail/GM2602274753732",
       "deepLink": null,
-      "status": "available",
+      "status": "removed",
       "productId": "2602271055110356",
       "variantId": "2610101385342290",
       "specId": "2610101385342290",
       "skuId": null,
-      "lastmod": "2026-10-10"
+      "lastmod": "2026-12-17"
     },
     {
       "id": "myship-6f93129d9e2ea43b",
@@ -107,12 +107,12 @@
       "sourceImageUrl": "https://myship.7-11.com.tw/i/cgdm/GM2602274753732/2610091383953547.jpg",
       "sourceUrl": "https://myship.7-11.com.tw/general/detail/GM2602274753732",
       "deepLink": null,
-      "status": "soldout",
+      "status": "removed",
       "productId": "2602271055110356",
       "variantId": "2610091383954479",
       "specId": "2610091383954479",
       "skuId": null,
-      "lastmod": "2026-10-13"
+      "lastmod": "2026-12-17"
     },
     {
       "id": "myship-d5d25e3e871d92d5",
@@ -123,12 +123,12 @@
       "sourceImageUrl": "https://myship.7-11.com.tw/i/cgdm/GM2602274753732/2610061379865818.jpg",
       "sourceUrl": "https://myship.7-11.com.tw/general/detail/GM2602274753732",
       "deepLink": null,
-      "status": "available",
+      "status": "removed",
       "productId": "2602271055110356",
       "variantId": "2610061379866081",
       "specId": "2610061379866081",
       "skuId": null,
-      "lastmod": "2026-10-06"
+      "lastmod": "2026-12-17"
     },
     {
       "id": "myship-1a5ab9d1f239ec74",
@@ -155,12 +155,12 @@
       "sourceImageUrl": "https://myship.7-11.com.tw/i/cgdm/GM2602274753732/2612131477817974.jpg",
       "sourceUrl": "https://myship.7-11.com.tw/general/detail/GM2602274753732",
       "deepLink": null,
-      "status": "soldout",
+      "status": "removed",
       "productId": "2602271055110356",
       "variantId": "2610061379863798",
       "specId": "2610061379863798",
       "skuId": null,
-      "lastmod": "2026-12-13"
+      "lastmod": "2026-12-17"
     },
     {
       "id": "myship-06db9db3cc1a5974",
@@ -347,12 +347,12 @@
       "sourceImageUrl": "https://myship.7-11.com.tw/i/cgdm/GM2602274753732/2611231448424817.jpg",
       "sourceUrl": "https://myship.7-11.com.tw/general/detail/GM2602274753732",
       "deepLink": null,
-      "status": "soldout",
+      "status": "removed",
       "productId": "2602271055110356",
       "variantId": "2609231362449572",
       "specId": "2609231362449572",
       "skuId": null,
-      "lastmod": "2026-11-23"
+      "lastmod": "2026-12-17"
     },
     {
       "id": "myship-987fecd67b0a803a",
@@ -715,12 +715,12 @@
       "sourceImageUrl": "https://myship.7-11.com.tw/i/cgdm/GM2602274753732/2606051201379442.jpg",
       "sourceUrl": "https://myship.7-11.com.tw/general/detail/GM2602274753732",
       "deepLink": null,
-      "status": "soldout",
+      "status": "removed",
       "productId": "2602271055110356",
       "variantId": "2606051201389431",
       "specId": "2606051201389431",
       "skuId": null,
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-17"
     },
     {
       "id": "myship-55f3b77eb968adc6",
